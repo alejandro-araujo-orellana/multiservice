@@ -1,0 +1,10 @@
+# Windows download metadata (alternate data streams copied into WSL)
+*:Zone.Identifier
+
+# Local archives
+*.zip
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
