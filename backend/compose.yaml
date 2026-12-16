@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: 'postgis/postgis:17-3.5'
+    labels:
+      # Spring Boot detects services by image name and doesn't know postgis/postgis;
+      # this label tells Docker Compose Support to treat it as PostgreSQL.
+      org.springframework.boot.service-connection: postgres
+    environment:
+      - 'POSTGRES_DB=multiservice'
+      - 'POSTGRES_USER=multiservice'
+      - 'POSTGRES_PASSWORD=local-only-password'
+    ports:
+      - '5432:5432'

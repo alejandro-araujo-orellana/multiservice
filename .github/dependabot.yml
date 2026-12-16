@@ -1,0 +1,13 @@
+# Dependency vulnerability / update scanning (docs/backend-setup-guide.md §6, step 3).
+version: 2
+updates:
+  - package-ecosystem: maven
+    directory: /backend
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
